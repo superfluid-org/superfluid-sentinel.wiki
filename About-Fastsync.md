@@ -10,7 +10,7 @@ Building a state from scratch is not problematic, and arguably the most decentra
 If sentinel is connected to one third party node provider, this state building can quickly consume all the free-tier resources available to the user.
 
 
-## Problem
+# Problem
 - Time and resource consuming
 - Drag sentinel operator to have a proper infrastructure of RPC nodes, or use third party node provider at non free-tier level.
 - Breaking code changes may lead to a resync of network state.
@@ -26,7 +26,7 @@ _InterPlanetary File System_ (IPFS) - File System used to store and retrieve sna
 _Content Identifier_ (CID) - Content addressing in IPFS context.
 
 
-## Fast Sync
+# Fast Sync
 
 Enables sentinel instance to retrieve a snapshot from external services, lowering the boot time and RPC node requirements.
 
@@ -34,5 +34,5 @@ By default `FASTSYNC` is enabled and if there is a public snapshot the sentinel 
 
 All public snapshots are published on IPFS and CID is saved on `manifest.json` file along with the IPFS gateway to access the data file.
 
-## Process 
+# Process 
 [TODO]
