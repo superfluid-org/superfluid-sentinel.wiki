@@ -34,5 +34,14 @@ By default `FASTSYNC` is enabled and if there is a public snapshot the sentinel 
 
 All public snapshots are published on IPFS and CID is saved on `manifest.json` file along with the IPFS gateway to access the data file.
 
-# Process 
-[TODO]
+# Process of generating and publish snapshots
+
+- Every two week new snapshots are published and pinned on the IPFS network. _(using scripts found in this repo)_
+- A new manifest file is merged to IPFS_UPDATE branch of this repo, using a backend service to automate this step.
+- Before a new release is made, the last IPFS_UPDATE branch is merged to the master branch, making the release package with the most updated information.
+
+## Additional notes:
+
+- On each breaking change of the database schema, the snapshots must be updated with the new schema.
+- When a new release is published, the old snapshots will be unpinned from the IPFS network. If you want to freeze a specific snapshot version, please pin it.
+
